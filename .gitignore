@@ -1,0 +1,4 @@
+model/
+feature_matrix.pkl
+metadata.pkl
+# Ignore model files
